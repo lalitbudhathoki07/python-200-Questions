@@ -1,3 +1,4 @@
+#This program takes two numbers as input from the user and performs basic arithmetic operations such as addition, multiplication, division, and subtraction. It then prints the results of these operations.
 a=int(input("Enter first number:"))
 b=int(input("Enter second number:"))
 sum=a+b
